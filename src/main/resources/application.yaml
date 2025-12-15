@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: hw
+
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/mydb
